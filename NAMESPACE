@@ -1,0 +1,8 @@
+export(seir_mfg_het)
+export(sir_mfg_het)
+export(seir_mfg_hom)
+export(sir_mfg_hom)
+export(make_poisson_network)
+export(compute_Rt)
+importFrom(stats, dpois)
+importFrom(graphics, plot, lines, legend, title, par)

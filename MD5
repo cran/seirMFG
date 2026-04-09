@@ -1,0 +1,17 @@
+65e5f1f620c2c0ef7767c6ff96c8c749 *DESCRIPTION
+bd47e97fb6ab7fb4a3feb6de7510b0cc *LICENSE
+0aedaec32d0848cee0ca21fc903292bc *NAMESPACE
+a6c5389f8399f006e8e73407172a154b *R/heterogeneous.R
+532371615daef7eced8e52d24d2c2b80 *R/homogeneous.R
+580d5c8aa21be46486debc3010c7634d *R/network.R
+e7e1631666bfb1d834156f14b03abd39 *R/seirMFG-package.R
+76e123f5dcc8dee07678412adc0a2a84 *build/partial.rdb
+9a1795bfde487f9db900c69595537e2f *man/compute_Rt.Rd
+f7824c976580ce47885636e582bd6eaa *man/make_poisson_network.Rd
+76556d9ac3886c97f32f6ea2642c584e *man/seir_mfg_het.Rd
+3cff56d473985fcab731c38813ae85bb *man/seir_mfg_hom.Rd
+493c45aa278db937bb870fba4086aacd *man/sir_mfg_het.Rd
+08c3b993842c5d2f5dd0789b98b707e2 *man/sir_mfg_hom.Rd
+e2ef26ee93a5b7e6cf2fbfde80857e1b *tests/testthat.R
+4ebb543c40c358ccbbdfd7ea1d8b78a6 *tests/testthat/helper.R
+7634d131a4a5cc05f28daa282c59c044 *tests/testthat/test-core.R
